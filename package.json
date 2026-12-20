@@ -47,5 +47,10 @@
     "tsx": "^4.23.13",
     "typescript": "^7.0.2",
     "vite": "^8.0.10"
+  },
+  "overrides": {
+    "@firebase/firestore": {
+      "@grpc/grpc-js": "1.14.7"
+    }
   }
 }
